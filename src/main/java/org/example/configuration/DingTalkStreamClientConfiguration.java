@@ -1,4 +1,4 @@
-package org.example;
+package org.example.configuration;
 
 import com.dingtalk.open.app.api.OpenDingTalkClient;
 import com.dingtalk.open.app.api.OpenDingTalkStreamClientBuilder;

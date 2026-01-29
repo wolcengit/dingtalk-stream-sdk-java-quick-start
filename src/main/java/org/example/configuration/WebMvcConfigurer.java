@@ -1,4 +1,4 @@
-package org.example;
+package org.example.configuration;
 
 import org.example.controller.interceptor.AuthInterceptor;
 import org.springframework.beans.factory.annotation.Autowired;

@@ -1,3 +1,9 @@
+# 升级历史
+
+## 1.1.0-SNAPSHOT
+项目升级为完全使用 Spring Boot 3.x + JDK17
+
+
 # DingTalk Stream Mode 介绍
 
 ----
@@ -11,10 +17,11 @@ Java SDK for DingTalk Stream Mode API, Compared with the webhook mode, it is eas
 
 ----
 ```xml
+<!-- Source: https://mvnrepository.com/artifact/com.dingtalk.open/dingtalk-stream -->
 <dependency>
     <groupId>com.dingtalk.open</groupId>
-    <artifactId>app-stream-client</artifactId>
-    <version>1.0.5</version>
+    <artifactId>dingtalk-stream</artifactId>
+    <version>1.3.12</version>
 </dependency>
 ```
 

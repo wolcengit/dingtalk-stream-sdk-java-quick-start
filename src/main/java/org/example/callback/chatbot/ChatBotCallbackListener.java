@@ -1,6 +1,6 @@
 package org.example.callback.chatbot;
 
-import com.alibaba.fastjson.JSONObject;
+import com.alibaba.fastjson2.JSONObject;
 import com.dingtalk.open.app.api.models.bot.ChatbotMessage;
 import com.dingtalk.open.app.api.models.bot.MessageContent;
 import org.example.service.RobotGroupMessagesService;
